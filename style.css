@@ -1,0 +1,49 @@
+a{
+    text-decoration: none;
+}
+.btn-delete{
+    background-color: rgb(243, 93, 93);
+    margin-left: 5px;
+}
+.btn-edit{
+    background-color: rgb(118, 118, 243);
+}
+body{
+    background-color:rgb(214, 230, 189)
+}
+a{
+    padding: 2px 15px;
+    color: beige;
+    border-radius: 4px;
+}
+.add{
+     padding: 2px 15px;
+    color: beige;
+    border-radius: 4px;
+    background-color: #333;
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+th,td{
+    border-bottom: 1px solid #ddd;
+padding: 15px;
+}
+th{
+    text-align: left;
+}
+input{
+    background-color: aquamarine;
+    border-radius: 4px;
+}
+.submit{
+    background-color: aqua;
+    border-radius: 4px;
+    padding: 2px;
+}
+.cancel{
+    background-color:#333 ;
+    color: azure;
+}
